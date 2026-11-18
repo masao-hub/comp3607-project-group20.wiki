@@ -4,8 +4,8 @@
 
 - **Framework:** JUnit 5, run by Maven Surefire.
 - **Result:** 38 tests in 6 test classes, all passing.
-- **Coverage:** measured by JaCoCo. `mvn verify` fails if instruction coverage is below 75 percent. The current build passes this check. Exact figure: **TODO (copy from `target/site/jacoco/index.html`)**.
-- **Demo video:** **TODO (paste the YouTube link here)**
+- **Coverage:** measured by JaCoCo. `mvn verify` fails if instruction coverage is below 75 percent, and the current build passes this check at **[ ] percent** (15 classes analysed).
+- **Demo video:** [ ]
 
 Run everything with `mvn clean verify` (see [How to Run](How-to-Run)).
 
@@ -42,6 +42,10 @@ JaCoCo reports on 15 classes. Four classes are excluded from coverage because th
 
 These are tested manually inside BlueJ instead (next section). The exclusion is configured in `pom.xml` (the JaCoCo plugin `<excludes>` block).
 
+### Latest build result
+
+Running `mvn clean verify` on 18 November 2026 finished with `BUILD SUCCESS` in about 4.6 seconds. All 38 tests passed with no failures, errors or skipped tests. JaCoCo analysed 15 classes and reported "All coverage checks have been met". The build produced the plugin jar `target/bluej-telemetry-plugin-1.0-SNAPSHOT.jar` and a coverage report at `target/site/jacoco/index.html`.
+
 ## 2. Manual tests inside BlueJ
 
 The plugin glue is checked by running it in BlueJ. Each scenario below produces a JSON file and a PDF report.
@@ -54,21 +58,21 @@ The plugin glue is checked by running it in BlueJ. Each scenario below produces 
 
 | Check | Result |
 |---|---|
-| Plugin appears in Help > Installed Extensions | TODO |
-| Project opened and closed events recorded | TODO |
-| Class created, renamed and removed events recorded | TODO |
-| Idle time grows when the student stops editing | TODO |
-| Export JSON and Export PDF work from Tools > BJTrace | TODO |
-| Final export is written when BlueJ closes | TODO |
-| Two sessions produce two separate files | TODO |
-
-Sample outputs for each scenario: **TODO (add the `test-data` folder link)**.
+| Plugin appears in Help > Installed Extensions | [ ] |
+| Project opened and closed events recorded | [ ] |
+| Class created, renamed and removed events recorded | [ ] |
+| Idle time grows when the student stops editing | [ ] |
+| A compile error is recorded with the correct class and line number | [ ] |
+| A runtime exception is recorded as an event | [ ] |
+| Export JSON and Export PDF work from Tools > BJTrace | [ ] |
+| Final export is written when BlueJ closes | [ ] |
+| Two sessions produce two separate files | [ ] |
 
 ## 3. Demo video
 
 The video (about 8 to 10 minutes) shows the test suite running, then the three scenarios above and the reports each one produces.
 
-**Link:** TODO
+**Link:** [ ]
 
 ## 4. Known limitations
 
