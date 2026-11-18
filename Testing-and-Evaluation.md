@@ -43,7 +43,7 @@ These classes are checked by running the plugin inside BlueJ, using the scenario
 
 ### Latest build result
 
-Running `mvn clean verify` on 18 November 2026 finished with `BUILD SUCCESS` in about 4.6 seconds. All 38 tests passed with no failures, errors or skipped tests. JaCoCo analysed 15 classes and reported "All coverage checks have been met". The build produced the plugin jar `target/bluej-telemetry-plugin-1.0-SNAPSHOT.jar` and a coverage report at `target/site/jacoco/index.html`.
+Running `mvn clean verify` finished with `BUILD SUCCESS` in about 4.6 seconds. All 38 tests passed with no failures, errors or skipped tests. JaCoCo analysed 15 classes and reported "All coverage checks have been met". The build produced the plugin jar `target/bluej-telemetry-plugin-1.0-SNAPSHOT.jar` and a coverage report at `target/site/jacoco/index.html`.
 
 ## 2. Manual test scenarios in BlueJ
 
